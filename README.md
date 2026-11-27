@@ -1,6 +1,7 @@
 # Sistema logístico de monedas inteligentes
 
-Universidad Militar Nueva Granada (UMNG).
+Universidad Militar Nueva Granada (UMNG)
+
 Autores: Lina María Moreno Ospina y Bryan Andrey Martinez Montaño.
 
 Una moneda nueva avanza por una banda, se detiene frente a una compuerta, una cámara le toma una foto y un
@@ -9,6 +10,12 @@ solo si es moneda; el resultado se ve en la terminal del computador.
 
 > **Chat del proyecto:** pestaña "Asistente" del dashboard (`dashboard/dashboard_streamlit.py`) o la página
 > `chatbot/chat_proyecto.html`. Responde preguntas sobre todo lo que dice este README. Ver la [sección 10](#10-chat-asistente-del-proyecto).
+
+## Videos
+
+- [Video del funcionamiento](https://youtu.be/xipJipqpfAg)
+- [Video del chatbot](https://youtu.be/xjrG62ixGA0)
+- [Video de la interfaz funcionando con el reconocimiento](https://youtu.be/Q52fmZiJ-X0)
 
 ---
 
@@ -184,7 +191,8 @@ Ejemplos: *¿Cómo decide si es moneda? · ¿Por qué no se usa la ESP32-CAM? ·
 Para agregar conocimiento, añade una entrada (`id`, `titulo`, `claves`, `respuesta`) a `base_conocimiento.json`
 y vuelve a generar `chat_proyecto.html` (la página lleva la base copiada dentro).
 
-## 12. Fuentes
+
+## 11. Fuentes
 Banco de la República: fichas de las monedas de [$100](https://banrep.gov.co/es/billetes-monedas/moneda-100-pesos),
 [$200](https://www.banrep.gov.co/en/banknotes-coins/200-peso-coin) y [$500](https://banrep.gov.co/es/billetes-monedas/moneda-500-pesos),
 y [resolución BJD 22 de 2012](https://www.banrep.gov.co/sites/default/files/reglamentacion/archivos/bjd_22_2012.pdf).
